@@ -1,0 +1,20 @@
+#include<stdio.h>
+#include<string.h>
+void main()
+{
+    char name1[50]="mam";
+    int len = strlen(name1);
+    char name2[len];
+    for(int i=len-1,j=0;i>=0;i--,j++)
+    {
+        name2[j]=name1[i];
+    }
+   if(strcmp(name1,name2)==0)
+   {
+       printf("palindrome");
+   }
+   else
+   {
+       printf("not palindrome");
+   }
+}    
